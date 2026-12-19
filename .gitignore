@@ -1,0 +1,16 @@
+# Database lokal
+*.sqlite3
+*.sqlite3-*
+
+# File backup
+*.backup
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Konfigurasi lokal
+.env
+.vscode/

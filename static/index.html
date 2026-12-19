@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="id" data-theme="olive"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GEO-SHIELD | Monitoring Dashboard</title><meta name="description" content="Prototipe pemantauan gambut dan risiko hidrologi pascakebakaran."><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="themes.css"><link rel="stylesheet" href="monitoring-olive.css"></head>
+<body><aside class="sidebar" id="sidebar"><div class="brand"><div class="mark"><span></span><span></span><span></span></div><div><strong>GEO-SHIELD</strong><small>DASHBOARD</small></div></div>
+<div class="side-label">PEMANTAUAN</div><nav id="nav">
+<button data-page="overview" class="active"><span>▦</span> Ringkasan</button>
+<button data-page="thermal"><span>♨</span> Memori termal</button>
+<button data-page="hydro"><span>≈</span> Hidrologi</button>
+<button data-page="weather"><span>☁</span> Cuaca & satelit</button>
+<button data-page="alerts"><span>△</span> Peringatan <i id="alertBadge">0</i></button>
+<div class="side-label">PENGELOLAAN</div>
+<button data-page="history"><span>▤</span> Riwayat data</button>
+<button data-page="device"><span>⊙</span> Perangkat</button>
+<button data-page="settings"><span>⚙</span> Pengaturan</button></nav>
+<div class="side-bottom"><div class="node-avatar">N1</div><div><strong>GS-NODE-01</strong><small>Prototipe · CivIT</small></div></div></aside>
+<div class="shell"><header class="topbar"><button class="mobile-toggle" id="menuBtn" aria-label="Buka menu">☰</button><div class="crumb">GEO-SHIELD <span>/</span> <b id="crumb">Ringkasan</b></div><div class="top-right"><span class="live-pill" id="sourcePill"><span class="dot"></span> Mode simulasi</span><button class="icon-btn" id="downloadTop" title="Unduh CSV">⇩ <span>Ekspor</span></button></div></header>
+<main><div id="view"></div></main><footer>GEO-SHIELD · Tim CivIT, Universitas Tidar <span>Prototipe penelitian — bukan sistem peringatan operasional</span></footer></div>
+<input id="fileInput" type="file" accept=".csv,text/csv,.json,application/json" hidden><div id="toast" role="status"></div><script src="app.js"></script></body></html>
