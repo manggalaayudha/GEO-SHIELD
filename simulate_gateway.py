@@ -12,14 +12,14 @@ for i in range(6):
         "moisture_25cm": 60.0 + i * 0.4,
         "water_level_cm": 17.5 + i * 0.3,
         "float_switch_1": True,
-        "float_switch_2": False
+        "float_switch_2": False,
     }
 
     request = Request(
         URL,
         data=json.dumps(data).encode(),
         headers={"Content-Type": "application/json"},
-        method="POST"
+        method="POST",
     )
 
     with urlopen(request, timeout=5) as response:

@@ -1,72 +1,212 @@
 /* GEO-SHIELD — final Olive Green, semantic monitoring colors.
    The existing four Ringkasan metric colors are inherited unchanged. */
-:root[data-theme=olive] {
-  --rain:#626F9A;
+:root[data-theme="olive"] {
+  --rain: #626f9a;
 }
-:root[data-theme=olive] [data-monitoring-tone=temperature] {
-  --tint:#F6E5D8;--tint-line:#E9CEBB;--tone-text:#75462D;--tone-muted:#785D50;--tone-icon:#A05D36;--tone-icon-bg:#EED2BE;
+:root[data-theme="olive"] [data-monitoring-tone="temperature"] {
+  --tint: #f6e5d8;
+  --tint-line: #e9cebb;
+  --tone-text: #75462d;
+  --tone-muted: #785d50;
+  --tone-icon: #a05d36;
+  --tone-icon-bg: #eed2be;
 }
-:root[data-theme=olive] [data-monitoring-tone=deep-temperature] {
-  --tint:#E5EDDF;--tint-line:#CBDAC1;--tone-text:#36583A;--tone-muted:#526D50;--tone-icon:#4F774A;--tone-icon-bg:#CEDFC5;
+:root[data-theme="olive"] [data-monitoring-tone="deep-temperature"] {
+  --tint: #e5eddf;
+  --tint-line: #cbdac1;
+  --tone-text: #36583a;
+  --tone-muted: #526d50;
+  --tone-icon: #4f774a;
+  --tone-icon-bg: #cedfc5;
 }
-:root[data-theme=olive] [data-monitoring-tone=threshold] {
-  --tint:#F4EDCC;--tint-line:#E5D9A5;--tone-text:#66501E;--tone-muted:#705D2F;--tone-icon:#8D6A23;--tone-icon-bg:#ECDFB0;
+:root[data-theme="olive"] [data-monitoring-tone="threshold"] {
+  --tint: #f4edcc;
+  --tint-line: #e5d9a5;
+  --tone-text: #66501e;
+  --tone-muted: #705d2f;
+  --tone-icon: #8d6a23;
+  --tone-icon-bg: #ecdfb0;
 }
-:root[data-theme=olive] [data-monitoring-tone=history] {
-  --tint:#E9E7F0;--tint-line:#D9D3E2;--tone-text:#53466A;--tone-muted:#615674;--tone-icon:#72618B;--tone-icon-bg:#DCD5E8;
+:root[data-theme="olive"] [data-monitoring-tone="history"] {
+  --tint: #e9e7f0;
+  --tint-line: #d9d3e2;
+  --tone-text: #53466a;
+  --tone-muted: #615674;
+  --tone-icon: #72618b;
+  --tone-icon-bg: #dcd5e8;
 }
-:root[data-theme=olive] [data-monitoring-tone=moisture] {
-  --tint:#E5EDDF;--tint-line:#CBDAC1;--tone-text:#36583A;--tone-muted:#526D50;--tone-icon:#4F774A;--tone-icon-bg:#CEDFC5;
+:root[data-theme="olive"] [data-monitoring-tone="moisture"] {
+  --tint: #e5eddf;
+  --tint-line: #cbdac1;
+  --tone-text: #36583a;
+  --tone-muted: #526d50;
+  --tone-icon: #4f774a;
+  --tone-icon-bg: #cedfc5;
 }
-:root[data-theme=olive] [data-monitoring-tone=water] {
-  --tint:#DDEFF0;--tint-line:#C5E0E2;--tone-text:#275962;--tone-muted:#476C73;--tone-icon:#377D85;--tone-icon-bg:#C3DFE1;
+:root[data-theme="olive"] [data-monitoring-tone="water"] {
+  --tint: #ddeff0;
+  --tint-line: #c5e0e2;
+  --tone-text: #275962;
+  --tone-muted: #476c73;
+  --tone-icon: #377d85;
+  --tone-icon-bg: #c3dfe1;
 }
-:root[data-theme=olive] [data-monitoring-tone=rain] {
-  --tint:#E6E8F3;--tint-line:#D0D5E7;--tone-text:#414E76;--tone-muted:#535F7B;--tone-icon:#626F9A;--tone-icon-bg:#D1D7EB;
+:root[data-theme="olive"] [data-monitoring-tone="rain"] {
+  --tint: #e6e8f3;
+  --tint-line: #d0d5e7;
+  --tone-text: #414e76;
+  --tone-muted: #535f7b;
+  --tone-icon: #626f9a;
+  --tone-icon-bg: #d1d7eb;
 }
-:root[data-theme=olive] [data-monitoring-tone=olive] {
-  --tint:#E8ECD8;--tint-line:#D5DDC0;--tone-text:#354C2B;--tone-muted:#4E653D;--tone-icon:#697E50;--tone-icon-bg:#DCE4C3;
+:root[data-theme="olive"] [data-monitoring-tone="olive"] {
+  --tint: #e8ecd8;
+  --tint-line: #d5ddc0;
+  --tone-text: #354c2b;
+  --tone-muted: #4e653d;
+  --tone-icon: #697e50;
+  --tone-icon-bg: #dce4c3;
 }
 /* Thermal indicators use a distinct color for each reading type. */
-:root[data-theme=olive] .metric[data-monitoring-tone]:not([data-monitoring-tone=""]) {
-  background:var(--tint);border-color:var(--tint-line);
+:root[data-theme="olive"]
+  .metric[data-monitoring-tone]:not([data-monitoring-tone=""]) {
+  background: var(--tint);
+  border-color: var(--tint-line);
 }
-:root[data-theme=olive] .metric[data-monitoring-tone]:not([data-monitoring-tone=""]) .value {color:var(--tone-text)}
-:root[data-theme=olive] .metric[data-monitoring-tone]:not([data-monitoring-tone=""]) :is(.metric-head,.unit,.secondary-value){color:var(--tone-muted)}
-:root[data-theme=olive] .metric[data-monitoring-tone]:not([data-monitoring-tone=""]) .metric-icon{
-  display:grid;place-items:center;width:32px;height:32px;line-height:1;flex:none;border-radius:8px;background:var(--tone-icon-bg);color:var(--tone-icon);
+:root[data-theme="olive"]
+  .metric[data-monitoring-tone]:not([data-monitoring-tone=""])
+  .value {
+  color: var(--tone-text);
 }
-:root[data-theme=olive] .metric[data-monitoring-tone]:not([data-monitoring-tone=""]) .mini-dot{background:var(--tone-icon)}
+:root[data-theme="olive"]
+  .metric[data-monitoring-tone]:not([data-monitoring-tone=""])
+  :is(.metric-head, .unit, .secondary-value) {
+  color: var(--tone-muted);
+}
+:root[data-theme="olive"]
+  .metric[data-monitoring-tone]:not([data-monitoring-tone=""])
+  .metric-icon {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  line-height: 1;
+  flex: none;
+  border-radius: 8px;
+  background: var(--tone-icon-bg);
+  color: var(--tone-icon);
+}
+:root[data-theme="olive"]
+  .metric[data-monitoring-tone]:not([data-monitoring-tone=""])
+  .mini-dot {
+  background: var(--tone-icon);
+}
 /* Data summary panels take category tints; chart plots remain white with a category accent. */
-:root[data-theme=olive] .panel[data-monitoring-tone]:not(.chart-panel):not([data-monitoring-tone=""]){
-  background:var(--tint);border-color:var(--tint-line);
+:root[data-theme="olive"]
+  .panel[data-monitoring-tone]:not(.chart-panel):not(
+    [data-monitoring-tone=""]
+  ) {
+  background: var(--tint);
+  border-color: var(--tint-line);
 }
-:root[data-theme=olive] .panel[data-monitoring-tone]:not([data-monitoring-tone=""]) h2{color:var(--tone-text)}
-:root[data-theme=olive] .panel[data-monitoring-tone]:not(.chart-panel):not([data-monitoring-tone=""]) :is(.sub,.panel-title p,.info-list li,.tiny){
-  color:var(--tone-muted);
+:root[data-theme="olive"]
+  .panel[data-monitoring-tone]:not([data-monitoring-tone=""])
+  h2 {
+  color: var(--tone-text);
 }
-:root[data-theme=olive] .panel[data-monitoring-tone]:not(.chart-panel):not([data-monitoring-tone=""]) .info-list li {border-color:var(--tint-line)}
-:root[data-theme=olive] .panel[data-monitoring-tone]:not(.chart-panel):not([data-monitoring-tone=""]) .info-list li b{color:var(--tone-text)}
-:root[data-theme=olive] .panel.chart-panel[data-monitoring-tone]:not([data-monitoring-tone=""]){
-  border-top:3px solid var(--tone-icon);padding-top:17px;
+:root[data-theme="olive"]
+  .panel[data-monitoring-tone]:not(.chart-panel):not([data-monitoring-tone=""])
+  :is(.sub, .panel-title p, .info-list li, .tiny) {
+  color: var(--tone-muted);
 }
-:root[data-theme=olive] .panel[data-monitoring-tone=moisture] .rrkd-box{background:#F5F8EF;border-color:#CBDAC1}
-:root[data-theme=olive] .panel[data-monitoring-tone=moisture] .bar{background:#F4F7EF}
-:root[data-theme=olive] .panel[data-monitoring-tone=moisture] .depth-row:nth-child(2) .bar span{background:#547E9A}
+:root[data-theme="olive"]
+  .panel[data-monitoring-tone]:not(.chart-panel):not([data-monitoring-tone=""])
+  .info-list
+  li {
+  border-color: var(--tint-line);
+}
+:root[data-theme="olive"]
+  .panel[data-monitoring-tone]:not(.chart-panel):not([data-monitoring-tone=""])
+  .info-list
+  li
+  b {
+  color: var(--tone-text);
+}
+:root[data-theme="olive"]
+  .panel.chart-panel[data-monitoring-tone]:not([data-monitoring-tone=""]) {
+  border-top: 3px solid var(--tone-icon);
+  padding-top: 17px;
+}
+:root[data-theme="olive"] .panel[data-monitoring-tone="moisture"] .rrkd-box {
+  background: #f5f8ef;
+  border-color: #cbdac1;
+}
+:root[data-theme="olive"] .panel[data-monitoring-tone="moisture"] .bar {
+  background: #f4f7ef;
+}
+:root[data-theme="olive"]
+  .panel[data-monitoring-tone="moisture"]
+  .depth-row:nth-child(2)
+  .bar
+  span {
+  background: #547e9a;
+}
 /* Risk statuses remain separate from environmental measurement categories. */
-:root[data-theme=olive] .risk[data-risk=safe]{--risk-bg:#E8F2E5;--risk-line:#CCDDBF;--risk-ink:#355C35;--risk-icon:#D5E6CD}
-:root[data-theme=olive] .risk[data-risk=warn]{--risk-bg:#FFF3D8;--risk-line:#E8DAB3;--risk-ink:#795310;--risk-icon:#F4E2B1}
-:root[data-theme=olive] .risk[data-risk=danger]{--risk-bg:#FBE7E4;--risk-line:#E8C5C1;--risk-ink:#953B36;--risk-icon:#F0CECA}
-:root[data-theme=olive] .risk[data-risk=unknown]{--risk-bg:#EEF0EC;--risk-line:#D9DFD4;--risk-ink:#536052;--risk-icon:#DDE3D8}
-:root[data-theme=olive] .risk[data-risk]{background:var(--risk-bg);border-color:var(--risk-line)}
-:root[data-theme=olive] .risk[data-risk] :is(strong,h3){color:var(--risk-ink)}
-:root[data-theme=olive] .risk[data-risk] .risk-symbol{background:var(--risk-icon);color:var(--risk-ink)}
-:root[data-theme=olive] .risk[data-risk] .status{border:1px solid var(--risk-line)}
-:root[data-theme=olive] .event[data-risk]{
-  padding:13px 11px;margin:7px 0;border:1px solid var(--line);border-radius:7px;background:#fff;
+:root[data-theme="olive"] .risk[data-risk="safe"] {
+  --risk-bg: #e8f2e5;
+  --risk-line: #ccddbf;
+  --risk-ink: #355c35;
+  --risk-icon: #d5e6cd;
+}
+:root[data-theme="olive"] .risk[data-risk="warn"] {
+  --risk-bg: #fff3d8;
+  --risk-line: #e8dab3;
+  --risk-ink: #795310;
+  --risk-icon: #f4e2b1;
+}
+:root[data-theme="olive"] .risk[data-risk="danger"] {
+  --risk-bg: #fbe7e4;
+  --risk-line: #e8c5c1;
+  --risk-ink: #953b36;
+  --risk-icon: #f0ceca;
+}
+:root[data-theme="olive"] .risk[data-risk="unknown"] {
+  --risk-bg: #eef0ec;
+  --risk-line: #d9dfd4;
+  --risk-ink: #536052;
+  --risk-icon: #dde3d8;
+}
+:root[data-theme="olive"] .risk[data-risk] {
+  background: var(--risk-bg);
+  border-color: var(--risk-line);
+}
+:root[data-theme="olive"] .risk[data-risk] :is(strong, h3) {
+  color: var(--risk-ink);
+}
+:root[data-theme="olive"] .risk[data-risk] .risk-symbol {
+  background: var(--risk-icon);
+  color: var(--risk-ink);
+}
+:root[data-theme="olive"] .risk[data-risk] .status {
+  border: 1px solid var(--risk-line);
+}
+:root[data-theme="olive"] .event[data-risk] {
+  padding: 13px 11px;
+  margin: 7px 0;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #fff;
 }
 /* Preserve readable KPI labels on narrow panels. */
-:root[data-theme=olive] .metric .metric-head{gap:6px}
-:root[data-theme=olive] .metric .mini-dot{flex-shrink:0}
-:root[data-theme=olive] .metric .secondary-value{align-items:flex-start}
-:root[data-theme=olive] .metric .mini-dot{margin-top:5px}
+:root[data-theme="olive"] .metric .metric-head {
+  gap: 6px;
+}
+:root[data-theme="olive"] .metric .mini-dot {
+  flex-shrink: 0;
+}
+:root[data-theme="olive"] .metric .secondary-value {
+  align-items: flex-start;
+}
+:root[data-theme="olive"] .metric .mini-dot {
+  margin-top: 5px;
+}

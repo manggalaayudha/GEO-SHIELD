@@ -50,11 +50,11 @@ python3 simulate_gateway.py
 
 ## API Endpoints
 
-| Method | Endpoint | Function |
-|--------|----------|----------|
-| GET | /api/info | Informasi dataset |
-| GET | /api/readings | Mengambil data sensor |
-| POST | /api/readings | Menyimpan data sensor |
+| Method | Endpoint      | Function              |
+| ------ | ------------- | --------------------- |
+| GET    | /api/info     | Informasi dataset     |
+| GET    | /api/readings | Mengambil data sensor |
+| POST   | /api/readings | Menyimpan data sensor |
 
 ## Database
 
